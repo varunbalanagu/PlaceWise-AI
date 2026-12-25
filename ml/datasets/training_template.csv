@@ -1,0 +1,21 @@
+job_description,required_skills,data_source
+"[SYNTHETIC DEMO] Solve algorithmic problems using arrays, hash maps, and graph traversal; optimize time and memory complexity.","Data Structures & Algorithms;Core CS Fundamentals",synthetic_demo
+"[SYNTHETIC DEMO] Implement efficient search, sorting, trees, and graph algorithms; explain complexity tradeoffs.","Data Structures & Algorithms;Core CS Fundamentals",synthetic_demo
+"[SYNTHETIC DEMO] Build coding solutions with stacks, queues, linked lists, and binary search under runtime constraints.","Data Structures & Algorithms;Quantitative Aptitude",synthetic_demo
+"[SYNTHETIC DEMO] Design reusable data structures and solve coding challenges involving heaps, trees, and graphs.","Data Structures & Algorithms;System Design Primitives",synthetic_demo
+"[SYNTHETIC DEMO] Apply memoization and tabulation to optimization problems with overlapping subproblems.","Dynamic Programming;Data Structures & Algorithms",synthetic_demo
+"[SYNTHETIC DEMO] Develop dynamic programming solutions for sequence, knapsack, and path planning problems.","Dynamic Programming;Quantitative Aptitude",synthetic_demo
+"[SYNTHETIC DEMO] Analyze recurrence relations and implement bottom-up algorithms with bounded memory.","Dynamic Programming;Core CS Fundamentals",synthetic_demo
+"[SYNTHETIC DEMO] Select state transitions and optimize recursive solutions using caching and tabulation.","Dynamic Programming;Data Structures & Algorithms",synthetic_demo
+"[SYNTHETIC DEMO] Design scalable HTTP services with caching, load balancing, and database partitioning.","System Design Primitives;Core CS Fundamentals",synthetic_demo
+"[SYNTHETIC DEMO] Explain service availability, message queues, replication, and horizontal scaling for web systems.","System Design Primitives;Data Structures & Algorithms",synthetic_demo
+"[SYNTHETIC DEMO] Create backend architecture using API gateways, caches, relational storage, and resilient services.","System Design Primitives;Core CS Fundamentals",synthetic_demo
+"[SYNTHETIC DEMO] Evaluate system throughput, reliability, consistency, and capacity for distributed applications.","System Design Primitives;Quantitative Aptitude",synthetic_demo
+"[SYNTHETIC DEMO] Solve percentage, ratio, probability, and quantitative reasoning questions accurately.","Quantitative Aptitude;Core CS Fundamentals",synthetic_demo
+"[SYNTHETIC DEMO] Apply numerical reasoning, statistics basics, and estimation to engineering scenarios.","Quantitative Aptitude;System Design Primitives",synthetic_demo
+"[SYNTHETIC DEMO] Interpret data tables and solve time, work, probability, and arithmetic problems.","Quantitative Aptitude;Data Structures & Algorithms",synthetic_demo
+"[SYNTHETIC DEMO] Demonstrate logical reasoning, numerical analysis, and quantitative problem solving.","Quantitative Aptitude;Dynamic Programming",synthetic_demo
+"[SYNTHETIC DEMO] Use operating systems, networking, databases, and concurrency fundamentals in software development.","Core CS Fundamentals;System Design Primitives",synthetic_demo
+"[SYNTHETIC DEMO] Explain process scheduling, memory management, transactions, and network protocols.","Core CS Fundamentals;Data Structures & Algorithms",synthetic_demo
+"[SYNTHETIC DEMO] Build reliable applications with database indexing, concurrency control, and computer networking concepts.","Core CS Fundamentals;Dynamic Programming",synthetic_demo
+"[SYNTHETIC DEMO] Apply operating system, database, and networking concepts to troubleshoot backend services.","Core CS Fundamentals;Quantitative Aptitude",synthetic_demo
